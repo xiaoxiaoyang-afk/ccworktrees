@@ -1,0 +1,2 @@
+# ccworktrees
+claude code
